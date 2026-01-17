@@ -1,4 +1,4 @@
-# LazyCurl Wiki
+# LazyCurl Documentation
 
 > A powerful Terminal User Interface (TUI) HTTP client combining Lazygit's elegant interface with Postman's API testing capabilities.
 
@@ -6,36 +6,36 @@
 
 | Getting Started | Core Features | Advanced |
 |-----------------|---------------|----------|
-| [Installation](installation.md) | [Collections](collections.md) | [Import/Export](import-export.md) |
-| [Quick Start](getting-started.md) | [Environments](environments.md) | [External Editor](external-editor.md) |
-| [Keybindings](keybindings.md) | [Configuration](configuration.md) | [Session Persistence](session.md) |
+| [Installation](Installation) | [Collections](Collections) | [Import/Export](Import-Export) |
+| [Quick Start](Getting-Started) | [Environments](Environments) | [External Editor](External-Editor) |
+| [Keybindings](Keybindings) | [Configuration](Configuration) | [Session Persistence](Session) |
 
 ## Documentation Structure
 
 ### Getting Started
 
-- **[Installation](installation.md)** - Install LazyCurl on your system
-- **[Quick Start](getting-started.md)** - Create your first request in minutes
-- **[Keybindings](keybindings.md)** - Complete keyboard shortcuts reference
+- **[Installation](Installation)** - Install LazyCurl on your system
+- **[Quick Start](Getting-Started)** - Create your first request in minutes
+- **[Keybindings](Keybindings)** - Complete keyboard shortcuts reference
 
 ### User Guide
 
-- **[Collections](collections.md)** - Organize requests in folders and collections
-- **[Environments](environments.md)** - Manage variables across environments
-- **[Configuration](configuration.md)** - Customize themes, keybindings, and settings
+- **[Collections](Collections)** - Organize requests in folders and collections
+- **[Environments](Environments)** - Manage variables across environments
+- **[Configuration](Configuration)** - Customize themes, keybindings, and settings
 
 ### Features
 
-- **[Import/Export](import-export.md)** - Import from cURL, OpenAPI, Postman; Export to cURL
-- **[External Editor](external-editor.md)** - Edit request bodies in vim, VS Code, etc.
-- **[Session Persistence](session.md)** - Automatic state save and restore
-- **[Console](console.md)** - Request history and logging
-- **[CLI Reference](cli.md)** - Command-line interface and automation
+- **[Import/Export](Import-Export)** - Import from cURL, OpenAPI, Postman; Export to cURL
+- **[External Editor](External-Editor)** - Edit request bodies in vim, VS Code, etc.
+- **[Session Persistence](Session)** - Automatic state save and restore
+- **[Console](Console)** - Request history and logging
+- **[CLI Reference](CLI)** - Command-line interface and automation
 
 ### Reference
 
-- **[Statusbar](statusbar.md)** - Statusbar component API reference
-- **[Architecture](architecture.md)** - Technical architecture and design
+- **[Statusbar](Statusbar)** - Statusbar component API reference
+- **[Architecture](Architecture)** - Technical architecture and design
 
 ---
 
