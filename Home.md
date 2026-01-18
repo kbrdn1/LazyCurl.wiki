@@ -8,7 +8,7 @@
 |-----------------|---------------|----------|
 | [Installation](Installation) | [Collections](Collections) | [Import/Export](Import-Export) |
 | [Quick Start](Getting-Started) | [Environments](Environments) | [External Editor](External-Editor) |
-| [Keybindings](Keybindings) | [Configuration](Configuration) | [Session Persistence](Session) |
+| [Keybindings](Keybindings) | [Configuration](Configuration) | [Scripting API](Scripting-API-Reference) |
 
 ## Documentation Structure
 
@@ -26,6 +26,7 @@
 
 ### Features
 
+- **[Scripting API](Scripting-API-Reference)** - Pre/post-request JavaScript scripting with `lc` API
 - **[Import/Export](Import-Export)** - Import from cURL, OpenAPI, Postman; Export to cURL
 - **[External Editor](External-Editor)** - Edit request bodies in vim, VS Code, etc.
 - **[Session Persistence](Session)** - Automatic state save and restore
@@ -43,11 +44,11 @@
 
 ### Interface
 
-```
+```text
 ┌─Collections────────┬─Request──────────────────────────┐
 │                    │ POST    {{base_url}}/api/users   │
 │ ▼ My API           │──────────────────────────────────│
-│   ▶ Users          │ Params │ Auth │ Headers │ Body   │
+│   ▶ Users          │ Params │ Headers │ Body │ Pre │  │
 │     GET  /users    │──────────────────────────────────│
 │     POST /users    │ {                                │
 │   ▶ Products       │   "name": "{{user_name}}"        │
@@ -55,7 +56,7 @@
 │                    ├─Response─────────────────────────┤
 │                    │ 201 Created  │ 142ms │ 1.2 KB    │
 │                    │──────────────────────────────────│
-│                    │ Body │ Headers │ Cookies │Console│
+│                    │ Body │ Headers │ Tests │ Console │
 └────────────────────┴──────────────────────────────────┘
  NORMAL │ POST │ My API > Users │ dev │ ?:help
 ```
@@ -78,6 +79,8 @@
 | **Vim Navigation** | `h/j/k/l` navigation, modal editing |
 | **Collections** | Organize requests in folders (JSON files) |
 | **Environments** | Variable substitution with `{{var}}` syntax |
+| **JavaScript Scripting** | Pre/post-request scripts with `lc` API |
+| **Test Assertions** | Built-in assertion library for automated testing |
 | **Import/Export** | cURL, OpenAPI 3.x, Postman collections |
 | **External Editor** | Edit in vim, VS Code, nano, etc. |
 | **Session Persistence** | Auto-save/restore application state |
@@ -87,10 +90,11 @@
 
 ## Version
 
-This documentation covers **LazyCurl v1.2.0**.
+This documentation covers **LazyCurl v1.3.0** (Sprint 4).
 
 ### Changelog
 
+- **v1.3.0** - JavaScript scripting (Goja), test assertions, `lc` API
 - **v1.2.0** - Postman import/export, OpenAPI security schemes
 - **v1.1.0** - cURL import/export, Jump mode navigation
 - **v1.0.0** - Initial stable release
@@ -99,8 +103,8 @@ This documentation covers **LazyCurl v1.2.0**.
 
 ## Contributing
 
-See [CONTRIBUTING.md](../CONTRIBUTING.md) for development guidelines.
+See [CONTRIBUTING.md](https://github.com/kbrdn1/LazyCurl/blob/main/CONTRIBUTING.md) for development guidelines.
 
 ## License
 
-LazyCurl is [MIT licensed](../LICENSE).
+LazyCurl is [MIT licensed](https://github.com/kbrdn1/LazyCurl/blob/main/LICENSE).
